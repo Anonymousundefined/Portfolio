@@ -5,7 +5,7 @@ const projects = [
     id: 1,
     title: "Policy Management System",
     description: "A beautiful landing page app using React and Tailwind.",
-    image: "./../public/projects/Screenshot 2026-07-16 at 23.53.40.png",
+    image: "/projects/Screenshot 2026-07-16 at 23.53.40.png",
     tags: ["React", "TailwindCSS", ".net"],
     demoUrl: "https://red-stone-093863300.7.azurestaticapps.net/",
     githubUrl: "#",
