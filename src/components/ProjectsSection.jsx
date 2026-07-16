@@ -3,11 +3,11 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
+    title: "Policy Management System",
     description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
+    image: "./../public/projects/Screenshot 2026-07-16 at 23.53.40.png",
+    tags: ["React", "TailwindCSS", ".net"],
+    demoUrl: "https://red-stone-093863300.7.azurestaticapps.net/",
     githubUrl: "#",
   },
   {
