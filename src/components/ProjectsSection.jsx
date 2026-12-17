@@ -5,7 +5,7 @@ const projects = [
     id: 1,
     title: "Ticket Engine",
     description: "Real-time seat-booking engine with PostgreSQL row-level locking, 5-min seat holds, SignalR live updates, and Razorpay checkout—verified for zero double-bookings under 100-VU k6 load.",
-    image: "/projects/Project1.png",
+    image: "/projects/project1.png",
     tags: ["React", "TailwindCSS", ".NET", "C#", "PostgreSQL", "SignalR", "Razorpay", "Docker", "k6"],
     demoUrl: "https://ticket-engine-woad.vercel.app",
     githubUrl: "https://github.com/Anonymousundefined/TicketEngine",
@@ -14,21 +14,11 @@ const projects = [
     id: 2,
     title: "Synthesis Homeo Academy",
     description: "Full-stack CBT platform built with .NET, PostgreSQL, Redis, Razorpay, and React. Admins manage packages, teachers build timed tests, and students get instant grading, solutions, and results.",
-    image: "/projects/Project2.png",
+    image: "/projects/project2.png",
     tags: ["C#", ".NET", "PostgreSQL", "EF Core", "Redis", "Razorpay", "React", "Vite"],
     demoUrl: "https://synthesis-homeo-academy.vercel.app/",
     githubUrl: "https://github.com/Anonymousundefined/synthesis-homeo-academy",
   },
-  // {
-  //   id: 3,
-  //   title: "E-commerce Platform",
-  //   description:
-  //     "Full-featured e-commerce platform with user authentication and payment processing.",
-  //   image: "/projects/project3.png",
-  //   tags: ["React", "Node.js", "Stripe"],
-  //   demoUrl: "#",
-  //   githubUrl: "#",
-  // },
 ];
 
 export const ProjectsSection = () => {

@@ -4,7 +4,6 @@ import { cn } from "@/lib/utils";
 
 export const ThemeToggle = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
     const storedTheme = localStorage.getItem("theme");
@@ -16,17 +15,6 @@ export const ThemeToggle = () => {
       localStorage.setItem("theme", "light");
       setIsDarkMode(false);
     }
-
-    const handleScroll = () => {
-      // Once true, never becomes false
-      if (window.scrollY > 10) {
-        setIsScrolled(true);
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const toggleTheme = () => {
@@ -45,9 +33,7 @@ export const ThemeToggle = () => {
     <button
       onClick={toggleTheme}
       className={cn(
-        "fixed max-sm:hidden right-11 z-50 rounded-full p-2 text-foreground/80 transition-all duration-300 hover:text-primary",
-        isScrolled ? "top-1" : "top-3",
-        "focus:outline-none"
+        "fixed right-11 top-3 z-50 hidden rounded-full p-2 text-foreground/80 transition-colors duration-300 hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:block"
       )}
       aria-label="Toggle Theme"
     >
