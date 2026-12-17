@@ -5,7 +5,7 @@ const projects = [
     id: 1,
     title: "Ticket Engine",
     description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/Screenshot 2026-07-16 at 23.53.40.png",
+    image: "/projects/Project1.png",
     tags: ["React", "TailwindCSS", ".net"],
     demoUrl: "https://ticket-engine-woad.vercel.app",
     githubUrl: "https://github.com/Anonymousundefined/TicketEngine",
@@ -15,21 +15,21 @@ const projects = [
     title: "Synthesis Homeo Academy",
     description:
       "Interactive analytics dashboard with data visualization and filtering capabilities.",
-    image: "/projects/project2.png",
+    image: "/projects/Project22.png",
     tags: ["TypeScript", "D3.js", "Next.js"],
     demoUrl: "https://github.com/Anonymousundefined/synthesis-homeo-academy",
     githubUrl: "https://synthesis-homeo-academy.vercel.app/",
   },
-  {
-    id: 3,
-    title: "E-commerce Platform",
-    description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
-  },
+  // {
+  //   id: 3,
+  //   title: "E-commerce Platform",
+  //   description:
+  //     "Full-featured e-commerce platform with user authentication and payment processing.",
+  //   image: "/projects/project3.png",
+  //   tags: ["React", "Node.js", "Stripe"],
+  //   demoUrl: "#",
+  //   githubUrl: "#",
+  // },
 ];
 
 export const ProjectsSection = () => {
