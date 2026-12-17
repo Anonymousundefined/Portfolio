@@ -75,7 +75,7 @@ export const SkillsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: .6 }}
-          className="text-5xl font-bold text-center mb-16"
+          className="section-title mb-16 text-center"
         >
           My <span className="text-primary">Skills</span>
         </motion.h2>
@@ -130,7 +130,7 @@ export const SkillsSection = () => {
                 className={`${skill.icon} colored text-7xl skill-icon`}
               />
 
-              <h3 className="mt-6 text-lg font-semibold">{skill.name}</h3>
+              <h3 className="card-title mt-6">{skill.name}</h3>
 
             </motion.div>
 

@@ -5,13 +5,13 @@ export const AboutSection = () => {
     <section id="about" className="py-24 px-4 relative">
       {" "}
       <div className="container mx-auto max-w-5xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
+        <h2 className="section-title mb-12 text-center">
           About <span className="text-primary"> Me</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
-            <h3 className="text-2xl font-semibold">
+            <h3 className="card-title">
               Curious Engineer. Relentless Builder.
             </h3>
 {/* 
@@ -21,7 +21,7 @@ export const AboutSection = () => {
               applications using modern technologies.
             </p> */}
 
-            <p className="text-muted-foreground">
+            <p className="body-copy text-muted-foreground">
               I'm passionate about creating elegant solutions to complex
               problems, and I'm constantly learning new technologies and
               techniques to stay at the forefront of the ever-evolving web
@@ -35,10 +35,11 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href=""
+                href="/projects/Anmol_Mishra_Resume.pdf"
+                download="Anmol_Mishra_Resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
-                Download CV
+                Download Resume
               </a>
             </div>
           </div>
@@ -50,8 +51,8 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg"> Backend Development</h4>
-                  <p className="text-muted-foreground">
+                  <h4 className="card-title"> Backend Development</h4>
+                  <p className="body-copy text-muted-foreground">
                     Building secure, scalable APIs and server-side applications using modern frameworks and best engineering practices.
                   </p>
                 </div>
@@ -63,8 +64,8 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Cloud Engineering</h4>
-                  <p className="text-muted-foreground">
+                  <h4 className="card-title">Cloud Engineering</h4>
+                  <p className="body-copy text-muted-foreground">
                     Designing and deploying cloud-native applications while exploring Azure, containerization, automation, and deployment workflows.
                   </p>
                 </div>
@@ -77,8 +78,8 @@ export const AboutSection = () => {
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
-                  <p className="text-muted-foreground">
+                  <h4 className="card-title">Project Management</h4>
+                  <p className="body-copy text-muted-foreground">
                     Leading projects from conception to completion with agile
                     methodologies.
                   </p>

@@ -45,16 +45,16 @@ export const ThemeToggle = () => {
     <button
       onClick={toggleTheme}
       className={cn(
-        "fixed max-sm:hidden right-11 z-50 p-2 rounded-full transition-all duration-300",
+        "fixed max-sm:hidden right-11 z-50 rounded-full p-2 text-foreground/80 transition-all duration-300 hover:text-primary",
         isScrolled ? "top-1" : "top-3",
         "focus:outline-none"
       )}
       aria-label="Toggle Theme"
     >
       {isDarkMode ? (
-        <Sun className="h-6 w-6 text-yellow-300" />
+        <Sun className="h-4 w-4 text-foreground/80" />
       ) : (
-        <Moon className="h-6 w-6 text-blue-900" />
+        <Moon className="h-4 w-4 text-foreground/80" />
       )}
     </button>
   );

@@ -6,13 +6,8 @@ export const Footer = () => {
       <div className="container mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-4">
 
         {/* Left */}
-        <p className="text-sm text-muted-foreground text-center md:text-left">
+        <p className="body-copy text-muted-foreground text-center md:text-left">
           © {new Date().getFullYear()} <span className="font-medium text-foreground">Anmol Mishra</span>. All rights reserved.
-        </p>
-
-        {/* Center */}
-        <p className="text-sm text-muted-foreground text-center">
-          Built with React • Tailwind CSS • Framer Motion
         </p>
 
         {/* Right */}
