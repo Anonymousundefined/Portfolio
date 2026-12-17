@@ -3,22 +3,22 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "Policy Management System",
+    title: "Ticket Engine",
     description: "A beautiful landing page app using React and Tailwind.",
     image: "/projects/Screenshot 2026-07-16 at 23.53.40.png",
     tags: ["React", "TailwindCSS", ".net"],
-    demoUrl: "https://red-stone-093863300.7.azurestaticapps.net/",
-    githubUrl: "#",
+    demoUrl: "https://ticket-engine-woad.vercel.app",
+    githubUrl: "https://github.com/Anonymousundefined/TicketEngine",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Synthesis Homeo Academy",
     description:
       "Interactive analytics dashboard with data visualization and filtering capabilities.",
     image: "/projects/project2.png",
     tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://github.com/Anonymousundefined/synthesis-homeo-academy",
+    githubUrl: "https://synthesis-homeo-academy.vercel.app/",
   },
   {
     id: 3,
